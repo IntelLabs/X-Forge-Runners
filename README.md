@@ -1,4 +1,4 @@
-# Xe-Forge-Runners
+# X-Forge-Runners
 ![GitHub License](https://img.shields.io/github/license/IntelLabs/Xe-Forge-Runners)
 
 This repository collects runners for [X-Forge](https://github.com/IntelLabs/X-Forge):
