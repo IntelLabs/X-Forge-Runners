@@ -24,3 +24,7 @@ rajaperf/submit.sh VOL3D ENERGY    # some of them
 the lessons ledger to `../rajaperf-ws` (or `WS_ROOT`). `bench.py` is the external benchmark:
 it builds the suite with the trial's files in place and times baseline and trial at the
 sizes in `specs/default.yaml`.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Released under the [Apache License 2.0](LICENSE).
