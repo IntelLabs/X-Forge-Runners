@@ -25,6 +25,17 @@ the lessons ledger to `../rajaperf-ws` (or `WS_ROOT`). `bench.py` is the externa
 it builds the suite with the trial's files in place and times baseline and trial at the
 sizes in `specs/default.yaml`.
 
+`compare.py` (Slurm: `compare.sbatch`) builds develop, develop with every kernel's X-Forge
+output, and libxsmm/RAJAPerf's `vectorized` branch with the same compiler and flags, checks
+their checksums and times them interleaved on one node; it writes `COMPARISON.md` to
+`../rajaperf-compare/results` (or `CMP_ROOT`):
+
+```bash
+git -C ../RAJAPerf worktree add ../rajaperf-compare/vectorized origin/vectorized
+sbatch --dependency=afterany:<kernel jobs> --export=ALL,RUNNER=$PWD/rajaperf \
+  --output=../rajaperf-compare/cmp-%j.log rajaperf/compare.sbatch
+```
+
 ## Contributing and license
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Released under the [Apache License 2.0](LICENSE).
