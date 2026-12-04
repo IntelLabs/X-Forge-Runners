@@ -1,0 +1,10 @@
+# RAJAPerf sizes for the Base_OpenMP variant on one socket. llc: the suite's default problem
+# size (cache resident on large-LLC CPUs); dram: 2 GB allocated per rep, far beyond the LLC.
+# A trial is scored on both; neither may get slower. REPFACT stays 1: kernels with one
+# default rep would otherwise run none.
+default_variant: dram
+llc:
+  - dims: {SIZE: 0, REPFACT: 1.0}
+dram:
+  - dims: {SIZE: 2000000000, REPFACT: 1.0}
+weights: {llc: 0.5, dram: 0.5}
